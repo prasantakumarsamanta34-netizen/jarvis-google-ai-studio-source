@@ -1,0 +1,8 @@
+{
+  "name": "JARVIS",
+  "description": "A highly advanced, voice-interactive AI assistant using the Gemini Live API with a stunning Arc Reactor interface.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
